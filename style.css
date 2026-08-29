@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #8b4513 ;
+}
+
+/* Navbar */
+header {
+    background-color: #8b4513;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd6a5;
+}
+
+/* Home */
+.hero {
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background-color: #d99a6c;
+}
+
+.hero h2 {
+    font-size: 42px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #8b4513;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #d1419a;
+}
+
+/* Produk */
+#produk {
+    padding: 70px 8%;
+}
+
+.judul {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.emoji {
+    font-size: 65px;
+    background-color: #fff0df;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+    min-height: 60px;
+}
+
+.card h4 {
+    color: #d2691e;
+    font-size: 19px;
+    margin: 15px 0;
+}
+
+.card button {
+    border: none;
+    background-color: #8b4513;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #d2691e;
+}
+
+/* Tentang */
+.tentang {
+    background-color: #f5d0a9;
+    padding: 70px 15%;
+    text-align: center;
+}
+
+.tentang h2,
+.kontak h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.tentang p {
+    line-height: 1.8;
+}
+
+/* Kontak */
+.kontak {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.kontak p {
+    margin: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #4b2e20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tampilan Tablet */
+@media (max-width: 1000px) {
+    .produk-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 14px;
+    }
+
+    .produk-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
